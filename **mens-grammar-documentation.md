@@ -2,9 +2,8 @@
 
 In this page, just the format supported by IM3 is documented.
 
-The grammar is detailed in:
-* [EBNF grammar (MuRET branch)](https://github.com/davidrizo/im3/blob/muret/imcore/src/main/antlr4/es/ua/dlsi/im3/core/score/io/kern/grammar_ebnf.txt)
+The grammar is detailed in (_Currently, the most active development branch is that named "MuRET"._):
+* [EBNF grammar](https://github.com/davidrizo/im3/blob/muret/imcore/src/main/antlr4/es/ua/dlsi/im3/core/score/io/kern/grammar_ebnf.txt)
 * ANTLR4 format: [lexer](https://github.com/davidrizo/im3/blob/muret/imcore/src/main/antlr4/es/ua/dlsi/im3/core/score/io/kern/mensLexer.g4) and [parser](https://github.com/davidrizo/im3/blob/muret/imcore/src/main/antlr4/es/ua/dlsi/im3/core/score/io/kern/mensParser.g4)
 
-_Currently, the most active development branch is that named "MuRET"._
 
